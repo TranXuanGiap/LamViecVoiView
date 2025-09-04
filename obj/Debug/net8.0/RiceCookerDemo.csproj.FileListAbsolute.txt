@@ -228,3 +228,4 @@ C:\Users\admin\source\repos\RiceCookerDemo\obj\Debug\net8.0\refint\RiceCookerDem
 C:\Users\admin\source\repos\RiceCookerDemo\obj\Debug\net8.0\RiceCookerDemo.pdb
 C:\Users\admin\source\repos\RiceCookerDemo\obj\Debug\net8.0\RiceCookerDemo.genruntimeconfig.cache
 C:\Users\admin\source\repos\RiceCookerDemo\obj\Debug\net8.0\ref\RiceCookerDemo.dll
+C:\Users\admin\source\repos\RiceCookerDemo\obj\Debug\net8.0\RiceCookerDemo.sourcelink.json
