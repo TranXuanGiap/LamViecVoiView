@@ -1,0 +1,33 @@
+﻿@model IEnumerable<RiceCookerDemo.Models.Product>
+@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="row">
+    <!-- Sidebar bên trái -->
+    <div class="col-md-3">
+        @await Html.PartialAsync("_CategoryMenu")
+    </div>
+
+    <!-- Nội dung chính -->
+    <div class="col-md-9">
+        <h5 class="bg-primary text-white p-2">Sản phẩm mới nhất</h5>
+        <div class="row">
+            @foreach (var p in Model)
+            {
+                <div class="col-md-3">
+                    <div class="card mb-3">
+                        <img src="@p.Image" class="card-img-top" />
+                        <div class="card-body text-center">
+                            <h6>@p.Name</h6>
+                            <p class="text-danger">@p.Price.ToString("N0") đ</p>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <h5 class="bg-success text-white p-2">Sản phẩm nổi bật</h5>
+        @await Component.InvokeAsync("HotProduct")
+    </div>
+</div>

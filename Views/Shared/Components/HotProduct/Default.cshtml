@@ -1,0 +1,16 @@
+﻿@model IEnumerable<RiceCookerDemo.Models.Product>
+
+<div class="row">
+    @foreach (var p in Model)
+    {
+        <div class="col-md-3">
+            <div class="card mb-3">
+                <img src="@p.Image" class="card-img-top" />
+                <div class="card-body text-center">
+                    <h6>@p.Name</h6>
+                    <p class="text-danger">@p.Price.ToString("N0") đ</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>
